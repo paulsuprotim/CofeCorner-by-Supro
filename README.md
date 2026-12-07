@@ -62,7 +62,8 @@ CofeCorner-by-Supro/
 
 ## 🌐 Live Preview
 
-Visit the deployed website: **[CofeCorner on Netlify](https://cofecorner-by-supro.netlify.app/)**
+- **[CofeCorner on Netlify](https://cofecorner-by-supro.netlify.app/)**
+- **[CofeCorner on GitHub Pages](https://paulsuprotim.github.io/CofeCorner-by-Supro/)**
 
 ## 🤝 Contributing
 
